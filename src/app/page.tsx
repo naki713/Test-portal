@@ -197,7 +197,7 @@ export default function Home() {
         <footer className="bg-white rounded-lg shadow-sm p-6 mt-16">
           <div className="text-center">
             <p className="text-base font-bold text-gray-600 mb-2">
-              Kids Portalとともに子どもたちの学びを長年応援している
+              Test Portalとともに子どもたちの学びを長年応援している
             </p>
             <p className="text-base font-black text-gray-800 mb-4">
               「知る」「調べる」「遊ぶ」「体験する」「参加する」ことができるたくさんのコンテンツをお届けします
@@ -205,7 +205,7 @@ export default function Home() {
             <div className="flex justify-center space-x-6 text-sm font-semibold text-gray-500">
               <a href="#" className="hover:text-blue-600 hover:underline">このサイトについて</a>
               <a href="#" className="hover:text-blue-600 hover:underline">利用規約</a>
-              <a href="#" className="hover:text-blue-600 hover:underline">個人情報について</a>
+              <a href="#" className="hover:text-blue-600 hover:underline">個人情報について</a>  
               <a href="#" className="hover:text-blue-600 hover:underline">お問い合わせ</a>
             </div>
             <p className="text-sm font-bold text-gray-400 mt-4">© Test Portal</p>
