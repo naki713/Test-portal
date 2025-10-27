@@ -43,6 +43,7 @@ interface ModelViewerProps {
   cameraControls?: boolean;
   loading?: 'eager' | 'lazy';
   interactionPolicy?: 'allow-when-focused' | 'always';
+  scale?: number;
   className?: string;
   style?: React.CSSProperties;
 }
@@ -54,6 +55,7 @@ export default function ModelViewer({
   cameraControls = true,
   loading = 'lazy',
   interactionPolicy = 'allow-when-focused',
+  scale = 1,
   className,
   style,
 }: ModelViewerProps) {

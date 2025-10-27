@@ -73,6 +73,11 @@ export default function Home() {
                 <span className="hidden lg:inline text-black">かぞくのかたへ</span>
                 <span className="lg:hidden text-black">かぞく</span>
               </a>
+              
+              <a href="/tutorial" className="bg-white bg-opacity-10 hover:bg-opacity-20 text-white px-4 lg:px-6 py-3 rounded-full text-base font-bold transition-all duration-200 flex items-center space-x-2">
+                <span className="text-lg">🚀</span>
+                <span className="hidden sm:inline text-black">チュートリアル</span>
+              </a>
             </nav>
           </div>
         </header>
@@ -122,6 +127,7 @@ export default function Home() {
                       src="https://modelviewer.dev/shared-assets/models/Horse.glb"
                       alt="図鑑用3Dモデル"
                       loading="lazy"
+                      scale={2}
                       style={{ width: '100%', height: '100%' }}
                     />
                   </div>
